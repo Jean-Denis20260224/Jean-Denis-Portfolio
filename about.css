@@ -322,3 +322,14 @@ footer{
     padding:25px;
     margin-top:80px;
 }
+
+.about-banner {
+    margin: 30px auto 50px;
+    max-width: 900px;
+    background: linear-gradient(135deg,#0284c7,#2563eb);
+    color: white;
+    padding: 18px;
+    border-radius: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
