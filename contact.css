@@ -1,6 +1,6 @@
-/* ==========================
-   GLOBAL STYLES
-========================== */
+/* ===============================
+   GLOBAL RESET
+================================ */
 
 * {
     margin: 0;
@@ -15,9 +15,9 @@ body {
     line-height: 1.7;
 }
 
-/* ==========================
+/* ===============================
    NAVIGATION
-========================== */
+================================ */
 
 nav {
     display: flex;
@@ -27,6 +27,9 @@ nav {
     gap: 15px;
     padding: 18px;
     background: #0f172a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     box-shadow: 0 2px 15px rgba(0,0,0,0.15);
 }
 
@@ -35,27 +38,28 @@ nav a {
     text-decoration: none;
     padding: 10px 18px;
     border-radius: 8px;
+    font-weight: 500;
     transition: 0.3s ease;
 }
 
 nav a:hover {
     background: #0284c7;
-    transform: translateY(-2px);
+    transform: translateY(-3px);
 }
 
-/* ==========================
+/* ===============================
    HERO SECTION
-========================== */
+================================ */
 
 .contact-hero {
+    text-align: center;
+    padding: 110px 20px;
     background: linear-gradient(
         135deg,
         #0f172a,
         #1e40af
     );
     color: white;
-    text-align: center;
-    padding: 100px 20px;
 }
 
 .contact-hero h1 {
@@ -65,7 +69,7 @@ nav a:hover {
 
 .hero-tagline {
     display: inline-block;
-    padding: 12px 25px;
+    padding: 14px 28px;
     border-radius: 50px;
     background: rgba(255,255,255,0.12);
     backdrop-filter: blur(8px);
@@ -78,6 +82,7 @@ nav a:hover {
     margin: auto;
     color: #e2e8f0;
     font-size: 1.1rem;
+    line-height: 2;
 }
 
 .availability {
@@ -87,24 +92,75 @@ nav a:hover {
 }
 
 .availability i {
-    font-size: 10px;
     margin-right: 8px;
+    font-size: 12px;
 }
 
-/* ==========================
+/* ===============================
    CONTACT SECTION
-========================== */
+================================ */
 
 .contact-container {
     max-width: 1300px;
     margin: 80px auto;
     padding: 0 20px;
     display: grid;
-    grid-template-columns: 1fr 1.4fr;
-    gap: 35px;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 30px;
 }
 
-.contact-info,
+/* ===============================
+   CONTACT INFO
+================================ */
+
+.contact-info {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.contact-info h2 {
+    color: #0284c7;
+    margin-bottom: 30px;
+}
+
+.info-card {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateX(6px);
+    background: #e0f2fe;
+}
+
+.info-card i {
+    font-size: 1.6rem;
+    color: #0284c7;
+}
+
+.info-card h3 {
+    margin-bottom: 5px;
+    color: #0f172a;
+}
+
+.info-card p,
+.info-card a {
+    text-decoration: none;
+    color: #64748b;
+}
+
+/* ===============================
+   CONTACT FORM
+================================ */
+
 .contact-form {
     background: white;
     padding: 35px;
@@ -112,52 +168,10 @@ nav a:hover {
     box-shadow: 0 10px 25px rgba(0,0,0,0.08);
 }
 
-.contact-info h2,
 .contact-form h2 {
     color: #0284c7;
     margin-bottom: 30px;
-    font-size: 2rem;
 }
-
-/* ==========================
-   INFO CARDS
-========================== */
-
-.info-card {
-    display: flex;
-    align-items: flex-start;
-    gap: 18px;
-    margin-bottom: 20px;
-    padding: 18px;
-    border-radius: 15px;
-    background: #f8fafc;
-    transition: 0.3s ease;
-}
-
-.info-card:hover {
-    background: #e0f2fe;
-    transform: translateX(5px);
-}
-
-.info-card i {
-    font-size: 1.5rem;
-    color: #0284c7;
-}
-
-.info-card h3 {
-    color: #0f172a;
-    margin-bottom: 5px;
-}
-
-.info-card p,
-.info-card a {
-    color: #64748b;
-    text-decoration: none;
-}
-
-/* ==========================
-   CONTACT FORM
-========================== */
 
 .contact-form form {
     display: flex;
@@ -166,7 +180,6 @@ nav a:hover {
 
 .contact-form input,
 .contact-form textarea {
-    width: 100%;
     padding: 15px;
     border: 1px solid #cbd5e1;
     border-radius: 12px;
@@ -177,24 +190,24 @@ nav a:hover {
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-    border-color: #0284c7;
     outline: none;
+    border-color: #0284c7;
     box-shadow: 0 0 10px rgba(2,132,199,0.2);
 }
 
 .contact-form button {
     border: none;
     padding: 16px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
     border-radius: 12px;
+    cursor: pointer;
     background: linear-gradient(
         135deg,
         #0284c7,
         #2563eb
     );
-    color: white;
-    font-size: 1rem;
-    font-weight: 600;
-    cursor: pointer;
     transition: 0.3s ease;
 }
 
@@ -202,14 +215,14 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
-/* ==========================
+/* ===============================
    PROFESSIONAL INTERESTS
-========================== */
+================================ */
 
 .services {
-    padding: 90px 20px;
     max-width: 1300px;
     margin: auto;
+    padding: 80px 20px;
     text-align: center;
 }
 
@@ -229,7 +242,7 @@ nav a:hover {
     background: white;
     padding: 35px 20px;
     border-radius: 20px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
     transition: 0.3s ease;
 }
 
@@ -252,20 +265,19 @@ nav a:hover {
     font-size: 1.2rem;
 }
 
-/* ==========================
-   SOCIAL SECTION
-========================== */
+/* ===============================
+   SOCIAL LINKS
+================================ */
 
 .social-links {
-    padding: 100px 20px;
+    padding: 90px 20px;
     text-align: center;
-    background: #f8fafc;
 }
 
 .social-links h2 {
     font-size: 2.5rem;
     color: #0f172a;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
 .social-subtitle {
@@ -283,17 +295,16 @@ nav a:hover {
 }
 
 .social-btn {
+    min-width: 220px;
     text-decoration: none;
     color: white;
-    min-width: 220px;
-    padding: 18px 25px;
+    padding: 18px 30px;
     border-radius: 18px;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 12px;
     font-weight: 600;
-    font-size: 1.05rem;
     transition: 0.4s ease;
     box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
@@ -310,7 +321,7 @@ nav a:hover {
     background: linear-gradient(
         135deg,
         #0077b5,
-        #005582
+        #005885
     );
 }
 
@@ -330,17 +341,17 @@ nav a:hover {
     );
 }
 
-/* ==========================
-   QUOTE SECTION
-========================== */
+/* ===============================
+   PROFESSIONAL QUOTE
+================================ */
 
 .contact-quote {
+    padding: 100px 20px;
     background: linear-gradient(
         135deg,
         #0f172a,
         #1e40af
     );
-    padding: 100px 20px;
 }
 
 .contact-quote blockquote {
@@ -349,13 +360,14 @@ nav a:hover {
     text-align: center;
     color: white;
     font-size: 2rem;
-    font-style: italic;
     line-height: 1.8;
+    font-style: italic;
+    font-weight: 300;
 }
 
-/* ==========================
+/* ===============================
    FOOTER
-========================== */
+================================ */
 
 footer {
     background: #0f172a;
@@ -364,22 +376,57 @@ footer {
     padding: 30px;
 }
 
-/* ==========================
-   RESPONSIVE DESIGN
-========================== */
+footer p {
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+}
+
+/* ===============================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 991px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-hero h1 {
+        font-size: 3rem;
+    }
+
+}
 
 @media (max-width: 768px) {
 
     nav {
         gap: 10px;
+        padding: 15px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+    }
+
+    .contact-hero {
+        padding: 80px 20px;
     }
 
     .contact-hero h1 {
-        font-size: 2.5rem;
+        font-size: 2.4rem;
     }
 
-    .contact-container {
-        grid-template-columns: 1fr;
+    .hero-tagline {
+        font-size: 0.9rem;
+    }
+
+    .contact-hero p {
+        font-size: 1rem;
+    }
+
+    .services h2,
+    .social-links h2 {
+        font-size: 2rem;
     }
 
     .service-grid {
