@@ -188,89 +188,113 @@ nav a:hover {
 ========================== */
 
 .services {
+    padding: 90px 20px;
     max-width: 1300px;
     margin: auto;
-    padding: 20px 20px 80px;
+    text-align: center;
 }
 
 .services h2 {
-    text-align: center;
-    margin-bottom: 40px;
+    font-size: 2.5rem;
     color: #0f172a;
-    font-size: 2.2rem;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.services h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #0284c7;
+    margin: 15px auto;
+    border-radius: 20px;
 }
 
 .service-grid {
+    margin-top: 50px;
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
-    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
 }
 
 .service-card {
     background: white;
-    text-align: center;
-    padding: 30px;
+    padding: 35px 25px;
     border-radius: 20px;
-    font-size: 1.1rem;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-    transition: 0.3s ease;
-}
-
-.service-card h3 {
-    margin-top: 15px;
-    color: #0f172a;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: all 0.35s ease;
+    cursor: pointer;
 }
 
 .service-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-10px);
+    background: linear-gradient(
+        135deg,
+        #0284c7,
+        #2563eb
+    );
+    color: white;
+}
+
+.service-card:hover h3 {
+    color: white;
+}
+
+.service-card {
+    font-size: 3rem;
+}
+
+.service-card h3 {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #0f172a;
+    transition: 0.3s;
 }
 
 /* ==========================
-   SOCIAL LINKS
+   PROFESSIONAL QUOTE
 ========================== */
 
-.social-links {
-    padding: 50px 20px;
+.contact-quote {
+    padding: 100px 20px;
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e40af
+    );
+}
+
+.contact-quote blockquote {
+    max-width: 900px;
+    margin: auto;
     text-align: center;
-}
-
-.social-links h2 {
-    margin-bottom: 30px;
-    font-size: 2rem;
-}
-
-.social-container {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-.social-btn {
-    text-decoration: none;
-    padding: 15px 28px;
-    border-radius: 12px;
     color: white;
-    font-weight: 600;
-    transition: 0.3s ease;
+    font-size: 2rem;
+    line-height: 1.8;
+    font-style: italic;
+    font-weight: 300;
+    position: relative;
 }
 
-.social-btn:hover {
-    transform: translateY(-4px);
+.contact-quote blockquote::before {
+    content: '"';
+    font-size: 5rem;
+    color: rgba(255,255,255,0.2);
+    position: absolute;
+    top: -40px;
+    left: -10px;
 }
 
-.linkedin {
-    background: #0077b5;
+.contact-quote blockquote::after {
+    content: '"';
+    font-size: 5rem;
+    color: rgba(255,255,255,0.2);
+    position: absolute;
+    bottom: -60px;
+    right: -10px;
 }
-
-.whatsapp {
-    background: #25d366;
-}
-
-.email {
-    background: #ea4335;
-}
-
 /* ==========================
    QUOTE SECTION
 ========================== */
