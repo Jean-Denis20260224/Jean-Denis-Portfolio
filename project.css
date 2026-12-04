@@ -307,3 +307,136 @@ footer {
     font-weight: 600;
     backdrop-filter: blur(8px);
 }
+
+/* ==========================
+   SECTION HEADINGS
+========================== */
+
+.projects-skills,
+.partners {
+    padding: 80px 20px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.projects-skills h2,
+.partners h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #0f172a;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.projects-skills h2::after,
+.partners h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #0284c7;
+    display: block;
+    margin: 15px auto 0;
+    border-radius: 20px;
+}
+
+/* ==========================
+   COMPETENCY CARDS
+========================== */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.skill {
+    background: white;
+    border-left: 5px solid #0284c7;
+    padding: 20px;
+    border-radius: 15px;
+    font-weight: 600;
+    color: #0f172a;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.skill:hover {
+    transform: translateY(-8px);
+    background: linear-gradient(
+        135deg,
+        #0284c7,
+        #2563eb
+    );
+    color: white;
+    border-left: 5px solid white;
+}
+
+/* ==========================
+   PARTNER ORGANIZATIONS
+========================== */
+
+.partner-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.partner-list span {
+    background: white;
+    color: #0369a1;
+    padding: 15px 24px;
+    border-radius: 50px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.partner-list span:hover {
+    background: linear-gradient(
+        135deg,
+        #0284c7,
+        #2563eb
+    );
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* ==========================
+   SECTION BACKGROUNDS
+========================== */
+
+.projects-skills {
+    background: #f8fafc;
+}
+
+.partners {
+    background: #ffffff;
+    border-radius: 25px;
+    margin-bottom: 80px;
+}
+
+/* ==========================
+   MOBILE RESPONSIVE
+========================== */
+
+@media (max-width: 768px) {
+
+    .projects-skills h2,
+    .partners h2 {
+        font-size: 2rem;
+    }
+
+    .skill {
+        text-align: center;
+    }
+
+    .partner-list span {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+
+
