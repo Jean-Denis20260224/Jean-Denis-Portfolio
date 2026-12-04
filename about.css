@@ -1,33 +1,251 @@
-/* Navigation */
+/* ==========================
+   NAVIGATION
+========================== */
 
-nav{
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    flex-wrap:wrap;
-    gap:15px;
-    padding:15px;
-    background:#0f172a;
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px;
+    background: #0f172a;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
 }
 
-nav a{
-    color:white;
-    text-decoration:none;
-    padding:10px 15px;
-    border-radius:5px;
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s ease;
 }
 
-nav a:hover{
-    background:#0284c7;
+nav a:hover {
+    background: #0284c7;
+    transform: translateY(-2px);
 }
 
-.about{
-    max-width:1200px;
-    margin:auto;
-    padding:80px 20px;
-    text-align:center;
+/* ==========================
+   ABOUT SECTION
+========================== */
+
+.about {
+    max-width: 1300px;
+    margin: auto;
+    padding: 80px 20px;
+    text-align: center;
 }
 
+.about h1 {
+    font-size: 3.5rem;
+    color: #0f172a;
+    margin-bottom: 30px;
+}
+
+.profile-container {
+    margin-bottom: 50px;
+}
+
+.profile {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #38bdf8;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    margin-bottom: 25px;
+}
+
+.profile-container h2 {
+    color: #0f172a;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.profile-container p {
+    color: #0284c7;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.about-content {
+    margin-top: 40px;
+}
+
+.about-content p {
+    max-width: 950px;
+    margin: 0 auto 25px;
+    color: #475569;
+    font-size: 1.08rem;
+    line-height: 1.9;
+}
+
+.about-content h2 {
+    color: #1e3a8a;
+    font-size: 2rem;
+    margin-top: 60px;
+    margin-bottom: 35px;
+}
+
+/* ==========================
+   PROFESSIONAL PROFILE
+========================== */
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.highlight-card {
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e40af
+    );
+    color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+.highlight-card:hover {
+    transform: translateY(-8px);
+}
+
+.highlight-card h3 {
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.highlight-card p {
+    color: #e2e8f0;
+    margin: 0;
+}
+
+/* ==========================
+   SKILLS
+========================== */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.skill-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.skill-card h3 {
+    color: #0284c7;
+    margin: 15px 0;
+}
+
+.skill-card p {
+    font-size: 0.95rem;
+    margin: 0;
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* ==========================
+   ORGANIZATIONS
+========================== */
+
+.organizations {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.organizations span {
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.organizations span:hover {
+    background: #0284c7;
+    color: white;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer {
+    text-align: center;
+    background: #0f172a;
+    color: white;
+    padding: 30px;
+    margin-top: 80px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 768px) {
+
+    .about {
+        padding: 60px 20px;
+    }
+
+    .about h1 {
+        font-size: 2.5rem;
+    }
+
+    .profile {
+        width: 180px;
+        height: 180px;
+    }
+
+    .profile-container h2 {
+        font-size: 1.6rem;
+    }
+
+    .about-content h2 {
+        font-size: 1.6rem;
+    }
+
+    .about-content p {
+        font-size: 1rem;
+    }
+
+    .highlight-card,
+    .skill-card {
+        padding: 25px;
+    }
+
+    .organizations {
+        gap: 10px;
+    }
+
+    .organizations span {
+        font-size: 0.9rem;
+        padding: 10px 15px;
+    }
+}
 .about h1{
     font-size:3rem;
     margin-bottom:20px;
