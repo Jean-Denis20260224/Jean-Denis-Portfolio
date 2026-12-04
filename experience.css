@@ -342,3 +342,15 @@ footer {
         font-size: 0.9rem;
     }
 }
+
+.experience-banner {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    background: linear-gradient(135deg,#0284c7,#2563eb);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
