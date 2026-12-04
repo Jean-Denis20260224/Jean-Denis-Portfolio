@@ -204,4 +204,74 @@ footer{
 
 }
 
+/* =========================
+   MISSION SECTION
+========================= */
+
+.mission {
+    padding: 100px 10%;
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e40af
+    );
+}
+
+.mission-container {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    padding: 50px;
+    border-radius: 25px;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.mission h2 {
+    color: #ffffff;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.mission h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #38bdf8;
+    display: block;
+    margin: 15px auto 0;
+    border-radius: 10px;
+}
+
+.mission p {
+    color: #e2e8f0;
+    font-size: 1.15rem;
+    line-height: 2;
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .mission {
+        padding: 70px 20px;
+    }
+
+    .mission-container {
+        padding: 35px 25px;
+    }
+
+    .mission h2 {
+        font-size: 2rem;
+    }
+
+    .mission p {
+        font-size: 1rem;
+    }
+}
 
