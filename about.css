@@ -1,19 +1,26 @@
 /* ==========================
-   NAVIGATION
+   STICKY NAVIGATION
 ========================== */
 
-nav {
+nav{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
+
     gap: 15px;
     padding: 18px;
+
     background: #0f172a;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
 }
 
-nav a {
+nav a{
     color: white;
     text-decoration: none;
     padding: 10px 18px;
@@ -22,9 +29,13 @@ nav a {
     transition: 0.3s ease;
 }
 
-nav a:hover {
+nav a:hover{
     background: #0284c7;
     transform: translateY(-2px);
+}
+
+nav a.active{
+    background: #0284c7;
 }
 
 /* ==========================
