@@ -1,44 +1,29 @@
-/* ==========================
-   GLOBAL STYLES
-========================== */
-
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
 }
 
-html{/* ==========================
-   EXPERIENCE PAGE
-========================== */
-
 body{
-    background:#f8fafc;
-    color:#1e293b;
     font-family:'Poppins',sans-serif;
-    margin:0;
-    padding:0;
+    background:#f8fafc;
+    color:#334155;
 }
 
-/* ==========================
-   STICKY NAVIGATION
-========================== */
+/* NAVIGATION */
 
 nav{
     position:sticky;
     top:0;
     z-index:1000;
+    background:#0f172a;
 
     display:flex;
     justify-content:center;
-    align-items:center;
     flex-wrap:wrap;
-
     gap:15px;
-    padding:18px 20px;
 
-    background:#0f172a;
-    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+    padding:18px;
 }
 
 nav a{
@@ -46,22 +31,15 @@ nav a{
     text-decoration:none;
     padding:10px 18px;
     border-radius:8px;
-    font-weight:500;
-    transition:0.3s ease;
+    transition:.3s;
 }
 
-nav a:hover{
-    background:#0284c7;
-    transform:translateY(-2px);
-}
-
+nav a:hover,
 nav a.active{
     background:#0284c7;
 }
 
-/* ==========================
-   EXPERIENCE SECTION
-========================== */
+/* EXPERIENCE */
 
 .experience{
     max-width:1200px;
@@ -73,150 +51,114 @@ nav a.active{
     text-align:center;
     font-size:3rem;
     color:#0f172a;
-    margin-bottom:20px;
+    margin-bottom:25px;
+}
+
+.experience-banner{
+    text-align:center;
+    max-width:950px;
+    margin:0 auto 30px;
+
+    background:linear-gradient(
+        135deg,
+        #0284c7,
+        #2563eb
+    );
+
+    color:white;
+    padding:18px;
+    border-radius:15px;
 }
 
 .experience-intro{
-    max-width:850px;
-    margin:0 auto 60px;
     text-align:center;
+    max-width:900px;
+    margin:0 auto 60px;
     color:#64748b;
-    line-height:1.8;
-    font-size:1.1rem;
 }
 
-/* ==========================
-   TIMELINE
-========================== */
+/* TIMELINE */
 
 .timeline{
-    position:relative;
-    max-width:1000px;
-    margin:auto;
-}
-
-.timeline::before{
-    content:"";
-    position:absolute;
-    left:25px;
-    top:0;
-    width:4px;
-    height:100%;
-    background:#0284c7;
-    border-radius:10px;
+    border-left:4px solid #0284c7;
+    padding-left:30px;
 }
 
 .timeline-item{
-    position:relative;
-    margin-left:70px;
-    margin-bottom:35px;
-    padding:30px;
-
     background:white;
+    margin-bottom:30px;
+    padding:30px;
     border-radius:15px;
-
-    box-shadow:0 8px 25px rgba(0,0,0,0.08);
-
-    transition:0.3s ease;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
 }
 
-.timeline-item:hover{
-    transform:translateY(-5px);
+.timeline-item h2{
+    color:#0f172a;
+    margin-bottom:8px;
 }
 
-.timeline-item::before{
-    content:"";
-    position:absolute;
-    left:-56px;
-    top:35px;
-    width:18px;
-    height:18px;
-    border-radius:50%;
-    background:#0284c7;
-    border:4px solid white;
+.timeline-item h3{
+    color:#0284c7;
+    margin-bottom:15px;
 }
 
 .year{
     display:inline-block;
     background:#0284c7;
     color:white;
-    padding:8px 18px;
-    border-radius:30px;
-    font-weight:bold;
+    padding:6px 15px;
+    border-radius:25px;
     margin-bottom:15px;
 }
 
-.timeline-item h2{
-    margin-bottom:15px;
-    color:#0f172a;
+.timeline-item ul{
+    margin-top:15px;
+    padding-left:20px;
 }
 
-.timeline-item p{
-    color:#64748b;
-    line-height:1.7;
+.timeline-item li{
+    margin-bottom:8px;
 }
 
-/* ==========================
-   ACHIEVEMENTS
-========================== */
+/* ACHIEVEMENTS */
 
 .achievements{
     max-width:1200px;
-    margin:60px auto;
-    padding:0 20px;
-}
-
-.achievements h2{
-    text-align:center;
-    margin-bottom:40px;
-    color:#0f172a;
+    margin:auto;
+    padding:20px;
 }
 
 .achievement-grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
     gap:25px;
+    margin-top:30px;
 }
 
 .achievement-card{
     background:white;
-    padding:35px;
+    padding:30px;
     border-radius:15px;
     text-align:center;
-
-    box-shadow:0 8px 25px rgba(0,0,0,0.08);
-
-    transition:0.3s;
-}
-
-.achievement-card:hover{
-    transform:translateY(-5px);
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
 }
 
 .achievement-card h3{
-    font-size:2.5rem;
     color:#0284c7;
     margin-bottom:10px;
 }
 
-.achievement-card p{
-    color:#64748b;
-}
-
-/* ==========================
-   EXPERTISE SECTION
-========================== */
+/* EXPERTISE */
 
 .skills-highlight{
     max-width:1200px;
     margin:auto;
-    padding:60px 20px 80px;
+    padding:60px 20px;
 }
 
 .skills-highlight h2{
     text-align:center;
-    margin-bottom:40px;
-    color:#0f172a;
+    margin-bottom:30px;
 }
 
 .expertise-grid{
@@ -226,90 +168,65 @@ nav a.active{
 }
 
 .expertise-card{
-    background:linear-gradient(
-        135deg,
-        #0f172a,
-        #1e40af
-    );
-
+    background:#0f172a;
     color:white;
-    padding:20px;
-    border-radius:12px;
+    padding:18px;
     text-align:center;
+    border-radius:12px;
+}
+
+/* PARTNERS */
+
+.partners{
+    max-width:1200px;
+    margin:auto;
+    padding:20px 20px 80px;
+}
+
+.partners h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.partner-list{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.partner-list span{
+    background:#e0f2fe;
+    color:#0369a1;
+    padding:12px 20px;
+    border-radius:50px;
     font-weight:600;
-
-    transition:0.3s;
 }
 
-.expertise-card:hover{
-    transform:translateY(-5px);
-
-    background:linear-gradient(
-        135deg,
-        #0284c7,
-        #38bdf8
-    );
-}
-
-/* ==========================
-   FOOTER
-========================== */
+/* FOOTER */
 
 footer{
     background:#0f172a;
     color:white;
     text-align:center;
-    padding:30px;
-    margin-top:50px;
+    padding:25px;
 }
 
-/* ==========================
-   MOBILE RESPONSIVE
-========================== */
+/* MOBILE */
 
 @media(max-width:768px){
-
-    nav{
-        gap:10px;
-        padding:15px;
-    }
-
-    nav a{
-        font-size:0.9rem;
-        padding:8px 12px;
-    }
-
-    .experience{
-        padding:60px 20px;
-    }
 
     .experience h1{
         font-size:2.2rem;
     }
 
-    .experience-intro{
-        font-size:1rem;
-    }
-
-    .timeline::before{
-        left:15px;
-    }
-
-    .timeline-item{
-        margin-left:45px;
-        padding:20px;
-    }
-
-    .timeline-item::before{
-        left:-32px;
-    }
-
-    .achievement-card h3{
-        font-size:2rem;
+    .timeline{
+        padding-left:15px;
     }
 
     .achievement-grid,
     .expertise-grid{
         grid-template-columns:1fr;
     }
+
 }
